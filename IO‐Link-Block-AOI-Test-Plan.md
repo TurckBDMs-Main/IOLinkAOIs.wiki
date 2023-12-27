@@ -1,9 +1,7 @@
 ## Test Plan Usage
-1. Create a new copy of the Test Report Document for this test.
-1. Name it with the AOI, rev, and test date.
-1. Copy the following test plan into the checklist.
+1. Open Test Report Template and copy the following test plan into the checklist, change list to checkbox bullets.
 1. Print out the document and hard copy fill it out.
-1. Once complete scan and upload results to github.
+1. Once complete scan and upload results to AOI folder in github. Name it with the AOI, rev, and test date.
 
 ## Test Plan
 1. Import L5K into Studio, create catalog ACD, verify all IO-Link Blocks are present in project.
