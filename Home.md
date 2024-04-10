@@ -4,4 +4,4 @@
 
 [IO-Link Block AOI Test Plan](https://github.com/nickcluteturck/IOLinkAOIs/wiki/IO%E2%80%90Link-Block-AOI-Test-Plan)
 
-IO-Link Device AOI Test Plan
+[IO-Link Device AOI Test Plan](https://github.com/nickcluteturck/IOLinkAOIs/wiki/IO%E2%80%90Link-Device-AOI-Test-Plan)
