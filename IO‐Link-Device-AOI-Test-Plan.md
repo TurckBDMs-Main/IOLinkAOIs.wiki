@@ -16,5 +16,7 @@
 1. Disconnect Device and verify missing device is on
 1. Connect incorrect device and verify missing device stays on
 1. Reconnect correct device and verify missing devices goes off
+1. Add test contact to disable / enable AOI.  Verify acyclic data points recover
+1. Verify data points go to zero when Wrong or Missing Device detected
 1. Add Test Plan for Process Data of specific device from github txt file.
 1. Add Test Plan for Acyclic Data of specific device from github txt file.
